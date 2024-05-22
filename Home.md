@@ -2,8 +2,8 @@
 **EMC Operational Development Branch:** Yali Mao (EMC) <br>
 **Other:** Huiya Chuang (EMC)<br>
 
-Newest NCO EE2 implementation standards:
-https://www.nco.ncep.noaa.gov/idsb/implementation_standards/ImplementationStandards.v11.0.0.pdf
+NCO EE2 implementation standards:
+https://www.nco.ncep.noaa.gov/idsb/implementation_standards
 
 # Update your branch at your fork with master at original repository<br>
 * Enter the clone of your fork
